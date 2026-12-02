@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "My Workspace",
+  "short_name": "MW",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#f4f7fc",
+  "background_color": "#f4f7fc",
+  "icons": [
+    {"src": "/assets/workspace-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/assets/workspace-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}

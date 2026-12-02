@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="zh-CN" data-menu="top"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My Workspace</title><link rel="icon" type="image/png" href="/assets/workspace-icon.png"><link rel="manifest" href="/app.webmanifest"><link rel="stylesheet" href="/style.css"></head>
+<body><aside class="workspace-nav"><div class="nav-header"><div class="brand"><img class="brand-icon" src="/assets/workspace-icon.png" alt="" width="32" height="32"><div>My Workspace</div></div><button id="nav-toggle" type="button" aria-controls="nav" aria-expanded="true" aria-label="折叠菜单" title="折叠菜单">‹</button></div><nav id="nav" aria-label="工作台菜单"></nav>
+<div class="nav-footer"><details class="appearance"><summary title="外观设置" aria-label="外观设置"><span class="material-icon" aria-hidden="true">settings</span><span class="settings-label">外观设置</span></summary><div class="appearance-panel">
+<label>菜单位置<select id="menu-layout"><option value="side">左侧竖排</option><option value="top">顶部横排</option></select></label>
+<label>显示模式<select id="display-mode"><option value="day">白天模式</option><option value="night">夜晚模式</option></select></label>
+<label>强调色<select id="theme-select"><option value="google">系统蓝</option><option value="blue">靛蓝</option><option value="green">绿色</option><option value="purple">紫色</option><option value="amber">琥珀</option></select></label>
+<button type="button" data-action="storage-settings" class="storage-settings-button">存储位置</button>
+</div></details><div class="offline"><i></i> 本地工作区</div></div></aside>
+<main id="content"></main><dialog id="dialog"></dialog><section id="alarms" aria-live="polite" hidden></section><div id="toast" role="status"></div><script type="module" src="/app.js"></script></body></html>

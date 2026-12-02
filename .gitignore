@@ -1,0 +1,10 @@
+/data/
+/runtime/
+/models/
+/安装包/
+*.apk
+*.log
+*.bak
+.storage-location.json
+.mobile-host/
+.env*
