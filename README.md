@@ -82,3 +82,10 @@ Windows 本地个人资源管理系统。需要 Node.js 18 或更新版本，以
 
 设计参考 [Homarr](https://github.com/homarr-labs/homarr) 的工作台、[Backstage](https://github.com/backstage/backstage) 的软件目录和 [GitHub Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases) 的版本归档。
 
+
+
+## 支持项目
+
+如果你觉得有用，请我喝杯咖啡吧。
+
+![请我喝杯咖啡的收款码](assets/coffee-payment.jpg)
